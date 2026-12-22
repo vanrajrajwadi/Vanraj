@@ -65,7 +65,7 @@ export const ForgotPasswordScreen = ({ navigation }: AuthStackScreenProps<'Forgo
         {/* Logo/Brand */}
         <View style={styles.logoContainer}>
           <Ionicons name="lock-closed" size={80} color="#007AFF" />
-          <Text style={styles.appName}>VanrajPassStore</Text>
+          <Text style={styles.appName}>Remembro</Text>
           <Text style={styles.tagline}>Secure Password Manager</Text>
         </View>
 

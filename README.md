@@ -1,4 +1,4 @@
-# VanrajPassStore - React Native Password Manager
+# Remembro - React Native Password Manager
 
 A professional React Native Expo application with TypeScript, featuring a complete authentication flow with API integration.
 
