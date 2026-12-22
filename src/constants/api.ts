@@ -17,9 +17,9 @@ export const API_ENDPOINTS = {
 } as const;
 
 export const STORAGE_KEYS = {
-  AUTH_TOKEN: '@auth_token',
-  REFRESH_TOKEN: '@refresh_token',
-  USER_DATA: '@user_data',
+  AUTH_TOKEN: 'auth_token',
+  REFRESH_TOKEN: 'refresh_token',
+  USER_DATA: 'user_data',
 } as const;
 
 export const APP_CONFIG = {

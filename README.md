@@ -119,9 +119,9 @@ export const API_BASE_URL = __DEV__
 ### Storage Keys
 ```typescript
 export const STORAGE_KEYS = {
-  AUTH_TOKEN: '@auth_token',
-  REFRESH_TOKEN: '@refresh_token',
-  USER_DATA: '@user_data',
+  AUTH_TOKEN: 'auth_token',
+  REFRESH_TOKEN: 'refresh_token',
+  USER_DATA: 'user_data',
 };
 ```
 
